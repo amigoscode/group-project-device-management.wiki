@@ -1,7 +1,4 @@
 
-
-
-
 ## Introduction 
 Weather station device owners currently have a hard time managing their devices effectively. They often have difficulty retrieving data, configuring settings, and monitoring device status remotely. This is a problem because it can lead to lost or unreliable data, and it can also make it difficult to schedule maintenance or address issues with the device.
 
@@ -25,6 +22,7 @@ The scope of the Device Management API includes the following functionality:
 * **Farmer**: A farmer wants to track the weather conditions on his farm for crop growth. He wants to view the data collected by his weather station devices in a visual format, and he wants to be able to set up alarms for specific conditions.
 * **Meteorologist**: A meteorologist wants to use a network of weather station devices to gather data for her research. She wants to be able to retrieve data from multiple devices at once, and she wants to be able to schedule regular maintenance for the devices.
 * **Developers**: Developers will use the API to manage and monitor their fleet of IOT weather stations. They will use the API to add, update, and delete devices, as well as retrieve information about device status, measurements, and history.
+
 
 
 ## Functional Requirements
@@ -91,6 +89,18 @@ The scope of the Device Management API includes the following functionality:
 * Continuously monitor and improve the API based on user feedback and usage data
 
 
+## Appendix
 
+### Architecture Diagram
+
+
+![device-management](https://user-images.githubusercontent.com/123637861/215841151-0589041d-c2f6-4510-b2ed-29d94b0d82f9.jpg)
+
+
+
+### Entity Relationship Diagram
+
+
+![erd](https://user-images.githubusercontent.com/123637861/215841736-779bb203-a987-4a9a-a247-b10b294ae058.png)
 
 
