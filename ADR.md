@@ -93,5 +93,5 @@ What message queue to use?
 
 ### Decision Outcome
 
-Chosen option: "Amazon SQS", because it is Ease of setup and to use. 
+Chosen option: "Amazon SQS", because it is ease of setup and to use. 
 It is sufficient for this project.
