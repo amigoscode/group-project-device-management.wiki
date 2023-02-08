@@ -94,13 +94,13 @@ The scope of the Device Management API includes the following functionality:
 ### Architecture Diagram
 
 
-![device-management](https://user-images.githubusercontent.com/123637861/215841151-0589041d-c2f6-4510-b2ed-29d94b0d82f9.jpg)
+![Device Management Architecture v1](https://user-images.githubusercontent.com/45082642/217601444-d49b9914-fec7-47e1-a216-9aee90afbd93.jpg)
 
 
 
 ### Entity Relationship Diagram
 
 
-![erd](https://user-images.githubusercontent.com/123637861/215841736-779bb203-a987-4a9a-a247-b10b294ae058.png)
+![Device Management ERD v1c](https://user-images.githubusercontent.com/45082642/217601579-829cdc42-8cf0-4fc8-acca-6c2bdddc60d4.jpg)
 
 
