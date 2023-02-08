@@ -22,7 +22,7 @@ What communication protocol to use?
 
 Chosen option: "MQTT", because it is lightweight, so it can work in very low bandwidth networks, MQTT allows communication between nodes in both reliable and unreliable networks.
 
-## Use Mosquitto  as MQTT broker
+## Use Eclipse Mosquitto  as MQTT broker
 
 ### Context and Problem Statement
 
@@ -42,7 +42,7 @@ What MQTT broker to use?
 
 ### Decision Outcome
 
-Chosen option: "MQTT", because it is a lightweight, open-source, and easy to use MQTT broker.
+Chosen option: "Eclipse Mosquitto", because it is a lightweight, open-source, and easy to use MQTT broker.
 The biggest problem with HiveMQ-CE is that it doesn't seem to offer many customization options. 
 While you can change the port that it runs on via the docker command, you can't change 
 the default username and password, and you can't enable encryption. 
@@ -89,7 +89,7 @@ What message queue to use?
 
 * Amazon SQS
 * Kafka
-* RabbbitMQ
+* RabbitMQ
 
 ### Decision Outcome
 
